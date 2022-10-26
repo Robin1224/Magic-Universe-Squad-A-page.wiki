@@ -1,6 +1,6 @@
 # Analyseren:
 
-Wij zijn begonnen met een teamcanvas om de rollen te bepalen en onze persoonlijke doelen en groepsdoelen op te schrijven. Uiteindelijk hebben we dit gezamenlijk besproken. Onderstaande rollen zijn uitgekozen. Ik was blij met de rol die ik had gekregen om alles rondom GitHub te begeleiden. Ik was niet echt bekend met GitHub/git, maar door dit groepsproject heb ik veel kunnen leren hierover. Ik was begonnen met opdracht forken vanuit fdnd squadpage, teamleden toegevoegd via collaboration in Github zo konden we samen uit de groep repository werken. Naast de onderstaande rollen heeft ieder ook deelgenomen in HTML, CSS en Javascript en Github.
+Wij zijn begonnen met een teamcanvas om de rollen te bepalen en onze persoonlijke doelen en groepsdoelen op te schrijven. Uiteindelijk hebben we dit gezamenlijk besproken. Onderstaande rollen zijn uitgekozen. Ik vond mijn rol prima, en was er tevreden mee. Daarna had Arexan de repository aangemaakt en iedereen eraan toegevoegd, waarna we konden beginnen met de leertaak. **Naast de onderstaande rollen heeft ieder ook deelgenomen in HTML, CSS en Javascript en Github.**
 
 * Celine - overzicht en planning
 * Sanne - vormgeving en styling
