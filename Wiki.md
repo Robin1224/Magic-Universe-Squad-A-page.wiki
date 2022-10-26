@@ -2,12 +2,13 @@
 
 Wij zijn begonnen met een teamcanvas om de rollen te bepalen en onze persoonlijke doelen en groepsdoelen op te schrijven. Uiteindelijk hebben we dit gezamenlijk besproken. Onderstaande rollen zijn uitgekozen. Ik was blij met de rol die ik had gekregen om alles rondom GitHub te begeleiden. Ik was niet echt bekend met GitHub/git, maar door dit groepsproject heb ik veel kunnen leren hierover. Ik was begonnen met opdracht forken vanuit fdnd squadpage, teamleden toegevoegd via collaboration in Github zo konden we samen uit de groep repository werken. Naast de onderstaande rollen heeft ieder ook deelgenomen in HTML, CSS en Javascript en Github.
 
-Celine - overzicht en planning
-Sanne - vormgeving en styling
-Robin - schetsen
-Cathelijn - reseacher (Googlen)
-Arexan - Github (push, fork, wiki, read me)
-Fatima - later bijgekomen in project en heeft geholpen bij alle stukken.
+* Celine - overzicht en planning
+* Sanne - vormgeving en styling
+* Robin - schetsen
+* Cathelijn - reseacher (Googlen)
+* Arexan - Github (push, fork, wiki, read me)
+* Fatima - later bijgekomen in project en heeft geholpen bij alle stukken.
+
 ![image](https://user-images.githubusercontent.com/81151231/197989320-c7aad804-4d63-4a45-b6bb-e6ccfd62435f.png)
 
 # Ontwerpen:
@@ -41,22 +42,22 @@ We hebben gewerkt met verschillende methoden. Voorbeelden hiervan zijn:
 
 ## HTML/CSS:
 
-classes
-:root met variabelen
-display: flex/grid
-:hover
-@media
-keyframes
+* classes
+* :root met variabelen
+* display: flex/grid
+* :hover
+* @media
+* keyframes
 
 ## Javascript:
 
-foreach loop
-toggle
-array.prototype.slice
-.length
-const - let
-setTimeout
-addEvenListener
+* foreach loop
+* toggle
+* array.prototype.slice
+* .length
+* const - let
+* setTimeout
+* addEvenListener
 
 # Integreren
 
